@@ -1,9 +1,9 @@
 <div align="center">
 
   <!-- HERO IDENTITY -->
-  <img src="./assets/matrix-banner.svg" width="100%" alt="Julian Hoang" />
+  <img src="./assets/jh-banner.png" width="100%" alt="Julian Hoang - Software Engineer" />
 
-  <br/>
+  <br/><br/>
 
   <!-- BIO & IDENTITY -->
   <p align="center">
@@ -36,11 +36,11 @@
 
 > *"Engineering resilient backend systems, clean domain boundaries, and precision web & mobile interfaces."*
 
-Hey, I'm **Julian Hoang** (**Thành Công** / `nhocbinhbo99`) - a **Backend-focused Full-stack Developer** based in Ho Chi Minh City, Vietnam.
+Hey, I'm **Julian Hoang** (**Thành Công** / `nhocbinhbo99`) - a final-year Software Engineering student at **IUH** (High-Quality Program, GPA 3.22/4.0) and **Backend-focused Full-stack Developer** based in Ho Chi Minh City, Vietnam.
 
-* **Enterprise Backend & Security (Production - Veron Group):** Implementing core RBAC/ABAC access control, 3-tier PII protection (AES-256 + HMAC-SHA256), and SHA-256 hash-chained audit logging modules in **CoreIam** on **vPlatform** (**Laravel 11**, **PostgreSQL**), supporting Decree 13/2023/ND-CP data-privacy controls.
-* **Full-Stack & Java / Node.js Systems:** Building concurrent web backends with **Java 21 / Spring Boot 3.5** (JPA `@Version` optimistic locking, EMVCo VietQR, SSE), **Node.js / Express**, **Maven Multi-module** re-architectures, and **React / TypeScript** interfaces.
-* **Mobile & Realtime Engineering:** Leading **HeartSync** - an Android-first **React Native (Expo 58)** app backed by **Supabase RLS** (14 tables), **LiveKit WebRTC** 1-on-1 calling, and quota-controlled **Gemini AI** Edge Functions.
+* **Enterprise Backend & Security (Veron Group):** Building multi-tenant RBAC/ABAC modules, 3-tier phone PII storage (masked, AES-256, HMAC-SHA256), and DB trigger-locked SHA-256 audit logs (`Laravel 11`, `PostgreSQL`), backed by `PHPUnit` feature & security tests.
+* **Resilient AI & Concurrency Systems (UnionTek & Capstone):** Pairing schema-validated Gemini JSON routers with backend catalog executors, 3-state Circuit Breakers, and PII-safe LRU caching (`Node.js`), alongside `Java 21 / Spring Boot 3.5` systems with JPA `@Version` optimistic locking, EMVCo VietQR, SSE, and `GitHub Actions` CI/CD.
+* **Mobile & Realtime Engineering (HeartSync Capstone):** Led a 3-developer team building a `React Native (Expo 58, TypeScript)` app with `Supabase` PostgreSQL RLS, transactional `record_swipe` RPC, `LiveKit` 1-on-1 WebRTC calls, and `Jest` unit/integration testing.
 
 ---
 
@@ -48,14 +48,13 @@ Hey, I'm **Julian Hoang** (**Thành Công** / `nhocbinhbo99`) - a **Backend-focu
 
 <table width="100%">
   <tr>
-    <td width="100%" valign="top">
-      <p><strong>vPLATFORM - COREIAM (VERON GROUP)</strong> &nbsp; <code>[PRODUCTION · IN PROGRESS]</code> &bull; <code>10/2026 - Present</code></p>
-      <p><sub>Backend / Full-stack Developer - Multi-Tenant RBAC/ABAC, PII Protection &amp; Audit Logging</sub></p>
+    <td width="50%" valign="top">
+      <p><strong>VERON GROUP - vPLATFORM (COREIAM)</strong><br/><code>[PRODUCTION]</code> &bull; <code>10/2026 - Present</code></p>
+      <p><sub>Backend / Full-stack Developer Intern</sub></p>
       <p>
-        Implementing and testing core modules in the <strong>CoreIam</strong> security package (<strong>11 governance sub-modules</strong>, <strong>16 migrations</strong>,
-        <strong>27 PHPUnit tests / 207 assertions</strong> including adversarial fuzzing). Built <strong>3-tier Phone PII protection</strong>
-        (<code>phone_masked</code>, AES-256 <code>phone_encrypted</code>, HMAC-SHA256 <code>phone_hash</code>) and PostgreSQL trigger-guarded
-        <strong>SHA-256 hash-chained audit logs</strong> supporting Decree 13/2023/ND-CP data-privacy controls.
+        Solved multi-tenant data isolation and Decree 13/2023/ND-CP privacy compliance by implementing RBAC/ABAC modules,
+        3-tier phone PII storage (masked, AES-256, HMAC-SHA256), and PostgreSQL trigger-locked SHA-256 audit logs.
+        Authored <strong>PHPUnit</strong> feature and security tests covering cross-tenant IDOR isolation, boundary validation, and XSS/SQLi fuzzing.
       </p>
       <p>
         <img src="https://img.shields.io/badge/Laravel_11-000000?style=flat-square&logo=laravel&logoColor=white" />
@@ -67,23 +66,57 @@ Hey, I'm **Julian Hoang** (**Thành Công** / `nhocbinhbo99`) - a **Backend-focu
         <img src="https://img.shields.io/badge/PHPUnit-000000?style=flat-square" />
       </p>
     </td>
+    <td width="50%" valign="top">
+      <p><strong>UNIONTEK - SIEUMUA247 AI CHATBOT (PoC)</strong><br/><code>[COMPLETED]</code> &bull; <code>07/2026 - 08/2026</code></p>
+      <p><sub>Backend / AI Chatbot Intern</sub></p>
+      <p>
+        Solved LLM price hallucination and API rate-limit outages by pairing a schema-validated <strong>Gemini AI</strong> JSON router
+        with deterministic backend catalog executors, a 3-state Circuit Breaker, and a PII-safe LRU cache.
+        Built automated <strong>Node.js</strong> regression suites (<code>npm test</code>) covering Vietnamese NLP disambiguation and fallback resilience.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+        <img src="https://img.shields.io/badge/Gemini_API-000000?style=flat-square" />
+        <img src="https://img.shields.io/badge/Fuse.js-000000?style=flat-square" />
+        <img src="https://img.shields.io/badge/Circuit_Breaker-000000?style=flat-square" />
+        <img src="https://img.shields.io/badge/LRU_Cache-000000?style=flat-square" />
+      </p>
+    </td>
   </tr>
 </table>
 
-<br/>
+---
 
 ## Selected Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/nhocbinhbo99/HeartSync-Mobile">HEARTSYNC</a></strong> &nbsp; <code>[MOBILE · IN PROGRESS]</code> &bull; <code>09/2026 - 11/2026</code></p>
-      <p><sub>Team Lead &amp; System Architect (Academic Capstone - Team of 3)</sub></p>
+      <p><strong><a href="https://github.com/haobodoi/ThunderFood_WWW">THUNDERFOOD</a></strong> &nbsp; <code>[WEB · COMPLETED]</code> &bull; <code>09/2026 - 11/2026</code></p>
+      <p><sub>Backend &amp; Integration Developer (Final Capstone)</sub></p>
       <p>
-        Android-first dating &amp; realtime communication app built with feature modules and strict repository contracts.
-        Splits PII into <code>profile_private</code> across <strong>14 Supabase RLS tables</strong>, uses transactional
-        <code>record_swipe</code> RPC, decoupled <strong>LiveKit WebRTC</strong> calling, quota-controlled <strong>Gemini AI</strong> Edge Functions,
-        and <strong>30 Jest suites (117 tests)</strong>.
+        Solved concurrent cart race conditions and manual payment reconciliation via <strong>JPA Optimistic Locking (<code>@Version</code>)</strong>,
+        live unit-price checks, dynamic EMVCo <strong>VietQR</strong> flows, and <strong>Server-Sent Events (SSE)</strong> order updates to React 18.
+        Backed by <strong>JUnit / <code>@WebMvcTest</code></strong> tests and <strong>GitHub Actions CI/CD</strong> (PR test &amp; Vite build checks; Docker + SSH/rsync VPS deploy + smoke checks on <code>main</code>).
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Java_21-000000?style=flat-square&logo=openjdk&logoColor=white" />
+        <img src="https://img.shields.io/badge/Spring_Boot_3.5-000000?style=flat-square&logo=springboot&logoColor=white" />
+        <img src="https://img.shields.io/badge/MariaDB_12-000000?style=flat-square&logo=mariadb&logoColor=white" />
+        <img src="https://img.shields.io/badge/React_18-000000?style=flat-square&logo=react&logoColor=white" />
+        <img src="https://img.shields.io/badge/JUnit-000000?style=flat-square" />
+        <img src="https://img.shields.io/badge/GitHub_Actions-000000?style=flat-square&logo=githubactions&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/nhocbinhbo99/HeartSync-Mobile">HEARTSYNC</a></strong> &nbsp; <code>[MOBILE · COMPLETED]</code> &bull; <code>09/2026 - 11/2026</code></p>
+      <p><sub>Team Lead (Team of 3) - Architecture, Auth &amp; Integration (Final Capstone)</sub></p>
+      <p>
+        Solved sensitive PII exposure and duplicate-match bugs in an Android-first dating &amp; realtime communication app.
+        Isolated PII into <code>profile_private</code> via <strong>Supabase PostgreSQL RLS</strong>, built transactional <code>record_swipe</code> RPC,
+        1-on-1 <strong>LiveKit WebRTC</strong> calling, JWT-secured <strong>Gemini AI</strong> Edge Functions, and <strong>Jest</strong> unit/integration tests alongside PR reviews.
       </p>
       <p>
         <img src="https://img.shields.io/badge/React_Native-000000?style=flat-square&logo=react&logoColor=white" />
@@ -94,31 +127,14 @@ Hey, I'm **Julian Hoang** (**Thành Công** / `nhocbinhbo99`) - a **Backend-focu
         <img src="https://img.shields.io/badge/Jest-000000?style=flat-square&logo=jest&logoColor=white" />
       </p>
     </td>
-    <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/haobodoi/ThunderFood_WWW">THUNDERFOOD</a></strong> &nbsp; <code>[WEB · IN PROGRESS]</code> &bull; <code>09/2026 - 11/2026</code></p>
-      <p><sub>Full-Stack Engineer &amp; Design System Lead (Academic Capstone)</sub></p>
-      <p>
-        Multi-vendor food ordering platform featuring concurrent cart management with <strong>JPA Optimistic Locking (<code>@Version</code>)</strong>,
-        dynamic <strong>VietQR (EMVCo)</strong> payment automation, real-time order updates via <strong>Server-Sent Events (SSE &lt;200ms)</strong>,
-        and a 66-token storefront design system.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Java_21-000000?style=flat-square&logo=openjdk&logoColor=white" />
-        <img src="https://img.shields.io/badge/Spring_Boot_3.5-000000?style=flat-square&logo=springboot&logoColor=white" />
-        <img src="https://img.shields.io/badge/MariaDB_12-000000?style=flat-square&logo=mariadb&logoColor=white" />
-        <img src="https://img.shields.io/badge/React_18-000000?style=flat-square&logo=react&logoColor=white" />
-        <img src="https://img.shields.io/badge/SSE-000000?style=flat-square" />
-        <img src="https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white" />
-      </p>
-    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong><a href="https://ticketflix.me">TICKETFLIX</a></strong> &nbsp; <code>[WEB · LIVE]</code> &bull; <code>09/2025 - 12/2025</code></p>
       <p><sub>Full-stack Developer (Academic Project)</sub></p>
       <p>
-        Online movie ticket booking platform featuring a real-time seat map (Standard, VIP, Double) with TTL locks,
-        <strong>Google OAuth 2.0 + JWT</strong> authentication, and <strong>MoMo Sandbox</strong> checkout.
+        Prevented concurrent double-booking on an interactive seat map (Standard, VIP, Double) using TTL temporary seat locks,
+        <strong>Google OAuth 2.0 + JWT</strong> authentication, and atomic <strong>MoMo Sandbox</strong> checkout, deployed live at <code>ticketflix.me</code>.
       </p>
       <p>
         <img src="https://img.shields.io/badge/React_19-000000?style=flat-square&logo=react&logoColor=white" />
@@ -129,9 +145,9 @@ Hey, I'm **Julian Hoang** (**Thành Công** / `nhocbinhbo99`) - a **Backend-focu
     </td>
     <td width="50%" valign="top">
       <p><strong><a href="https://github.com/nhocbinhbo99/PharmacyManagementSystem-Re-architecture">PHARMACY MANAGEMENT SYSTEM</a></strong> &nbsp; <code>[JAVA · COMPLETED]</code> &bull; <code>08/2025 - 11/2025</code></p>
-      <p><sub>Backend / Java Developer (Academic Re-architecture)</sub></p>
+      <p><sub>Backend / Java Developer (Re-architecture)</sub></p>
       <p>
-        Migrated a legacy monolith into a clean <strong>Maven Multi-module</strong> architecture (<code>common</code>, <code>server</code>, <code>client</code>)
+        Re-architected a legacy monolithic desktop app into a clean 3-module <strong>Maven</strong> architecture (<code>common</code>, <code>server</code>, <code>client</code>)
         with <strong>JPA / Hibernate</strong> ACID persistence for catalog, billing, inventory, and sales reporting.
       </p>
       <p>
@@ -175,6 +191,7 @@ Hey, I'm **Julian Hoang** (**Thành Công** / `nhocbinhbo99`) - a **Backend-focu
     <td width="80%" valign="middle">
       <img src="https://img.shields.io/badge/React_19-000000?style=flat-square&logo=react&logoColor=white" />
       <img src="https://img.shields.io/badge/React_Native_(Expo)-000000?style=flat-square&logo=expo&logoColor=white" />
+      <img src="https://img.shields.io/badge/HTML5_%2F_CSS3-000000?style=flat-square&logo=html5&logoColor=white" />
       <img src="https://img.shields.io/badge/Inertia.js-000000?style=flat-square&logo=inertia&logoColor=white" />
       <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=flat-square&logo=tailwindcss&logoColor=white" />
       <img src="https://img.shields.io/badge/Vite-000000?style=flat-square&logo=vite&logoColor=white" />
@@ -192,10 +209,12 @@ Hey, I'm **Julian Hoang** (**Thành Công** / `nhocbinhbo99`) - a **Backend-focu
     </td>
   </tr>
   <tr>
-    <td width="20%" valign="middle"><strong>TESTING &amp; TOOLS</strong></td>
+    <td width="20%" valign="middle"><strong>TESTING &amp; CI/CD</strong></td>
     <td width="80%" valign="middle">
       <img src="https://img.shields.io/badge/PHPUnit-000000?style=flat-square" />
+      <img src="https://img.shields.io/badge/JUnit_%2F_@WebMvcTest-000000?style=flat-square" />
       <img src="https://img.shields.io/badge/Jest-000000?style=flat-square&logo=jest&logoColor=white" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-000000?style=flat-square&logo=githubactions&logoColor=white" />
       <img src="https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white" />
       <img src="https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white" />
       <img src="https://img.shields.io/badge/Postman-000000?style=flat-square&logo=postman&logoColor=white" />

@@ -15,15 +15,15 @@
 
   <!-- 3. MATRIX COMMAND PROMPT TYPING -->
   <img
-    src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=17&pause=1000&color=FFFFFF&center=true&vCenter=true&width=760&height=36&lines=Backend-focused+Full-stack+Engineer+-+ACTIVE;vPlatform+CoreIam+(Laravel+11+%2B+PostgreSQL)+in+production;Java+21+%2F+Spring+Boot+%2B+Node.js+%2B+React+%2F+TypeScript;HeartSync+Mobile+(React+Native+%2B+Supabase+RLS+%2B+LiveKit);Explore+full+portfolio+at+thanhconghp.vercel.app"
+    src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=17&pause=1000&color=FFFFFF&center=true&vCenter=true&width=760&height=36&lines=Backend-focused+Full-stack+Engineer+-+ACTIVE;vPlatform+CoreIam+(Laravel+11+%2B+PostgreSQL)+in+production;Java+21+%2F+Spring+Boot+%2B+Node.js+%2B+React+%2F+TypeScript;HeartSync+Mobile+(React+Native+%2B+Supabase+RLS+%2B+LiveKit);Explore+full+portfolio+at+julianhoang.is-a.dev"
     alt="System log"
   />
 
   <br/><br/>
 
   <!-- 4. MONOCHROME MATRIX BADGES -->
-  <a href="https://thanhconghp.vercel.app/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-thanhconghp.vercel.app-050505?style=for-the-badge&labelColor=000000&color=ffffff" alt="Portfolio" />
+  <a href="https://julianhoang.is-a.dev/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-julianhoang.is--a.dev-050505?style=for-the-badge&labelColor=000000&color=ffffff" alt="Portfolio" />
   </a>
   &nbsp;
   <img src="https://img.shields.io/badge/ROLE-BACKEND_%26_FULL--STACK-050505?style=for-the-badge&labelColor=000000&color=ffffff" />
@@ -119,7 +119,7 @@ Hey, I'm **Julian Hoang** (**Thành Công** / `nhocbinhbo99`) - a **Backend-focu
         <img src="https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white" />
       </p>
     </td>
-x`  </tr>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong><a href="https://ticketflix.me">TICKETFLIX</a></strong> &nbsp; <code>[WEB · LIVE]</code> &bull; <code>09/2025 - 12/2025</code></p>
@@ -221,8 +221,8 @@ x`  </tr>
 
 <div align="center">
 
-  <a href="https://thanhconghp.vercel.app/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-thanhconghp.vercel.app-050505?style=for-the-badge&labelColor=000000&color=ffffff&logo=vercel&logoColor=white" alt="Portfolio" />
+  <a href="https://julianhoang.is-a.dev/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-julianhoang.is--a.dev-050505?style=for-the-badge&labelColor=000000&color=ffffff&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   &nbsp;
   <a href="mailto:thanhconghp.global@gmail.com">

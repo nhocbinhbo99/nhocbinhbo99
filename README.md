@@ -229,19 +229,11 @@ Hey, I'm **Julian Hoang** (**Thành Công** / `nhocbinhbo99`) - a final-year Sof
 ## Contact
 
 <p align="center">
-  <a href="https://julianhoang.is-a.dev/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-julianhoang.is--a.dev-050505?style=for-the-badge&labelColor=000000&color=ffffff&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/julianhoang/">
-    <img src="https://img.shields.io/badge/LINKEDIN-julianhoang-050505?style=for-the-badge&labelColor=000000&color=ffffff&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAgMS0yLjA2My0yLjA2NSAyLjA2NCAyLjA2NCAwIDEgMSAyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:thanhconghp.global@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-thanhconghp.global%40gmail.com-050505?style=for-the-badge&labelColor=000000&color=ffffff&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://zalo.me/0889285559">
-    <img src="https://img.shields.io/badge/ZALO-0889285559-050505?style=for-the-badge&labelColor=000000&color=ffffff&logo=zalo&logoColor=white" alt="Zalo" />
-  </a>
+  <img src="./assets/icons/globe.svg" width="14" height="14" alt="" />&nbsp;<a href="https://julianhoang.is-a.dev/">julianhoang.is-a.dev</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <img src="./assets/icons/linkedin.svg" width="14" height="14" alt="" />&nbsp;<a href="https://www.linkedin.com/in/julianhoang/">linkedin.com/in/julianhoang</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <img src="./assets/icons/mail.svg" width="14" height="14" alt="" />&nbsp;<a href="mailto:thanhconghp.global@gmail.com">thanhconghp.global@gmail.com</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <img src="./assets/icons/zalo.svg" width="14" height="14" alt="" />&nbsp;<a href="https://zalo.me/0889285559">Zalo: 0889285559</a>
 </p>

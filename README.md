@@ -1,11 +1,11 @@
 <div align="center">
 
-  <!-- 1. HERO MATRIX RAIN & IDENTITY -->
-  <img src="./assets/matrix-banner.svg" width="100%" alt="JULIAN HOANG // MATRIX CORE" />
+  <!-- HERO IDENTITY -->
+  <img src="./assets/matrix-banner.svg" width="100%" alt="Julian Hoang" />
 
   <br/>
 
-  <!-- 2. BIO & IDENTITY DESCRIPTION -->
+  <!-- BIO & IDENTITY -->
   <p align="center">
     <strong>Backend-focused Full-stack Developer</strong><br/>
     <sub>Engineering resilient backend systems, clean domain boundaries, and precision web &amp; mobile interfaces.</sub>
@@ -13,32 +13,26 @@
 
   <br/>
 
-  <!-- 3. MATRIX COMMAND PROMPT TYPING -->
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=17&pause=1000&color=FFFFFF&center=true&vCenter=true&width=760&height=36&lines=Backend-focused+Full-stack+Engineer+-+ACTIVE;vPlatform+CoreIam+(Laravel+11+%2B+PostgreSQL)+in+production;Java+21+%2F+Spring+Boot+%2B+Node.js+%2B+React+%2F+TypeScript;HeartSync+Mobile+(React+Native+%2B+Supabase+RLS+%2B+LiveKit);Explore+full+portfolio+at+julianhoang.is-a.dev"
-    alt="System log"
-  />
-
-  <br/><br/>
-
-  <!-- 4. MONOCHROME MATRIX BADGES -->
+  <!-- CONTACT & IDENTITY BAR -->
   <a href="https://julianhoang.is-a.dev/">
     <img src="https://img.shields.io/badge/PORTFOLIO-julianhoang.is--a.dev-050505?style=for-the-badge&labelColor=000000&color=ffffff" alt="Portfolio" />
   </a>
   &nbsp;
-  <img src="https://img.shields.io/badge/ROLE-BACKEND_%26_FULL--STACK-050505?style=for-the-badge&labelColor=000000&color=ffffff" />
+  <a href="https://www.linkedin.com/in/julianhoang/">
+    <img src="https://img.shields.io/badge/LINKEDIN-julianhoang-050505?style=for-the-badge&labelColor=000000&color=ffffff" alt="LinkedIn" />
+  </a>
   &nbsp;
-  <img src="https://img.shields.io/badge/LOCATION-HCMC%2C_VIETNAM-050505?style=for-the-badge&labelColor=000000&color=ffffff" />
+  <a href="mailto:thanhconghp.global@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-thanhconghp.global%40gmail.com-050505?style=for-the-badge&labelColor=000000&color=ffffff" alt="Email" />
+  </a>
   &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=nhocbinhbo99&style=for-the-badge&color=ffffff&labelColor=050505&label=TELEMETRY+READS" />
+  <img src="https://img.shields.io/badge/LOCATION-HCMC%2C_VIETNAM-050505?style=for-the-badge&labelColor=000000&color=ffffff" alt="Location" />
 
 </div>
 
-<br/>
+---
 
-<img src="./assets/matrix-divider.svg" width="100%" alt="---" />
-
-## WHO AM I ?
+## About
 
 > *"Engineering resilient backend systems, clean domain boundaries, and precision web & mobile interfaces."*
 
@@ -48,11 +42,9 @@ Hey, I'm **Julian Hoang** (**Thành Công** / `nhocbinhbo99`) - a **Backend-focu
 * **Full-Stack & Java / Node.js Systems:** Building concurrent web backends with **Java 21 / Spring Boot 3.5** (JPA `@Version` optimistic locking, EMVCo VietQR, SSE), **Node.js / Express**, **Maven Multi-module** re-architectures, and **React / TypeScript** interfaces.
 * **Mobile & Realtime Engineering:** Leading **HeartSync** - an Android-first **React Native (Expo 58)** app backed by **Supabase RLS** (14 tables), **LiveKit WebRTC** 1-on-1 calling, and quota-controlled **Gemini AI** Edge Functions.
 
-<br/>
+---
 
-<img src="./assets/matrix-divider.svg" width="100%" alt="---" />
-
-## PRODUCTION EXPERIENCE
+## Industry Experience
 
 <table width="100%">
   <tr>
@@ -80,7 +72,7 @@ Hey, I'm **Julian Hoang** (**Thành Công** / `nhocbinhbo99`) - a **Backend-focu
 
 <br/>
 
-## ACADEMIC & CAPSTONE SYSTEMS
+## Selected Projects
 
 <table>
   <tr>
@@ -152,9 +144,9 @@ Hey, I'm **Julian Hoang** (**Thành Công** / `nhocbinhbo99`) - a **Backend-focu
   </tr>
 </table>
 
-<img src="./assets/matrix-divider.svg" width="100%" alt="---" />
+---
 
-## LOADED MODULES
+## Technical Stack
 
 <table width="100%">
   <tr>
@@ -213,26 +205,11 @@ Hey, I'm **Julian Hoang** (**Thành Công** / `nhocbinhbo99`) - a **Backend-focu
   </tr>
 </table>
 
-<br/>
+---
 
-<img src="./assets/matrix-drone.svg" width="100%" alt="Matrix Chrome Dino Runner" />
-
-<img src="./assets/matrix-divider.svg" width="100%" alt="---" />
-
-<div align="center">
-
-  <a href="https://julianhoang.is-a.dev/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-julianhoang.is--a.dev-050505?style=for-the-badge&labelColor=000000&color=ffffff&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  &nbsp;
-  <a href="mailto:thanhconghp.global@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-thanhconghp.global%40gmail.com-050505?style=for-the-badge&labelColor=000000&color=ffffff&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://zalo.me/0889285559">
-    <img src="https://img.shields.io/badge/ZALO-0889285559-050505?style=for-the-badge&labelColor=000000&color=ffffff&logo=zalo&logoColor=white" alt="Zalo" />
-  </a>
-
-  <br/><br/>
-
-</div>
+<p align="center">
+  <a href="https://julianhoang.is-a.dev/">Portfolio: julianhoang.is-a.dev</a> &nbsp;|&nbsp;
+  <a href="https://www.linkedin.com/in/julianhoang/">LinkedIn: linkedin.com/in/julianhoang</a> &nbsp;|&nbsp;
+  <a href="mailto:thanhconghp.global@gmail.com">Email: thanhconghp.global@gmail.com</a> &nbsp;|&nbsp;
+  <a href="https://zalo.me/0889285559">Zalo: 0889285559</a>
+</p>

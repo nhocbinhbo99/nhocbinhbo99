@@ -22,8 +22,8 @@
     <img src="https://img.shields.io/badge/LINKEDIN-julianhoang-050505?style=for-the-badge&labelColor=000000&color=ffffff" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="mailto:thanhconghp.global@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-thanhconghp.global%40gmail.com-050505?style=for-the-badge&labelColor=000000&color=ffffff" alt="Email" />
+  <a href="mailto:contact@julianhoang.tech">
+    <img src="https://img.shields.io/badge/EMAIL-contact%40julianhoang.tech-050505?style=for-the-badge&labelColor=000000&color=ffffff" alt="Email" />
   </a>
   &nbsp;
   <img src="https://img.shields.io/badge/LOCATION-HCMC%2C_VIETNAM-050505?style=for-the-badge&labelColor=000000&color=ffffff" alt="Location" />
@@ -233,7 +233,7 @@ Hey, I'm **Julian Hoang** (**Thành Công** / `nhocbinhbo99`) - a final-year Sof
   &nbsp;&nbsp;|&nbsp;&nbsp;
   <img src="./assets/icons/linkedin.svg" width="14" height="14" alt="" />&nbsp;<a href="https://www.linkedin.com/in/julianhoang/">linkedin.com/in/julianhoang</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
-  <img src="./assets/icons/mail.svg" width="14" height="14" alt="" />&nbsp;<a href="mailto:thanhconghp.global@gmail.com">thanhconghp.global@gmail.com</a>
+  <img src="./assets/icons/mail.svg" width="14" height="14" alt="" />&nbsp;<a href="mailto:contact@julianhoang.tech">contact@julianhoang.tech</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
   <img src="./assets/icons/zalo.svg" width="14" height="14" alt="" />&nbsp;<a href="https://zalo.me/0889285559">Zalo: 0889285559</a>
 </p>

@@ -7,7 +7,7 @@
 
   <!-- BIO & IDENTITY -->
   <p align="center">
-    <strong>Backend-focused Full-stack Developer</strong><br/>
+    <strong>Full-stack Developer</strong><br/>
     <sub>Engineering resilient backend systems, clean domain boundaries, and precision web &amp; mobile interfaces.</sub>
   </p>
 
@@ -36,7 +36,7 @@
 
 > *"Engineering resilient backend systems, clean domain boundaries, and precision web & mobile interfaces."*
 
-Hey, I'm **Julian Hoang** (**Thành Công** / `nhocbinhbo99`) - a final-year Software Engineering student at **IUH** (High-Quality Program, GPA 3.22/4.0) and **Backend-focused Full-stack Developer** based in Ho Chi Minh City, Vietnam.
+Hey, I'm **Julian Hoang** (**Thành Công**) - a final-year Software Engineering student at **IUH** and **Full-stack Developer** based in Ho Chi Minh City, Vietnam.
 
 * **Enterprise Backend & Security (Veron Group):** Building multi-tenant RBAC/ABAC modules, 3-tier phone PII storage (masked, AES-256, HMAC-SHA256), and DB trigger-locked SHA-256 audit logs (`Laravel 11`, `PostgreSQL`), backed by `PHPUnit` feature & security tests.
 * **Resilient AI & Concurrency Systems (UnionTek & Capstone):** Pairing schema-validated Gemini JSON routers with backend catalog executors, 3-state Circuit Breakers, and PII-safe LRU caching (`Node.js`), alongside `Java 21 / Spring Boot 3.5` systems with JPA `@Version` optimistic locking, EMVCo VietQR, SSE, and `GitHub Actions` CI/CD.
